@@ -5,7 +5,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
-  const buildErrorMessage: string = 500
+  const buildErrorMessage: string = 'Internal Server Error'
 
   return (
     <>
